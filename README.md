@@ -1,0 +1,2 @@
+# AppTRIPMagazine
+app con manus
